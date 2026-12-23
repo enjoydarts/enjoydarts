@@ -1,0 +1,39 @@
+name: Update latest articles
+
+on:
+  schedule:
+    - cron: "0 17 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: update-latest-articles-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update-articles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Verify updater
+        run: PYTHONDONTWRITEBYTECODE=1 python3 -m unittest scripts/test_update_articles.py
+
+      - name: Update README articles
+        run: PYTHONDONTWRITEBYTECODE=1 python3 scripts/update_articles.py --readme README.md
+
+      - name: Commit README changes
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "No article updates to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Update latest articles"
+          git push
