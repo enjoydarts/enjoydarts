@@ -10,7 +10,7 @@ Building practical software, cloud infrastructure, and connected devices from Ja
 
 I'm a freelance software engineer and independent developer based in Japan, with over 15 years of Ruby on Rails experience. I work across application design, APIs, cloud infrastructure, and production operations, with an emphasis on maintainability, reliability, and sustainable operating costs.
 
-Alongside client work, I build open-source tools, AI applications, and connected devices. I travel around Japan while working, and enjoy gadgets, hi-fi audio, and fragrances.
+Alongside client work, I build open-source tools, AI applications, and connected devices. I live a nomadic lifestyle in Japan and enjoy gadgets, hi-fi audio, and fragrances.
 
 ## Featured Projects
 
