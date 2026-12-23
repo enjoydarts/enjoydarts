@@ -50,7 +50,6 @@ An open-source GNSS and environmental telemetry platform for the Nordic Thingy:9
 
 - [Trendivis](https://github.com/enjoydarts/trendivis) — A self-hosted research workspace for Japanese and US equity markets.
 - [DomainHome](https://github.com/enjoydarts/domainhome) — A self-hosted domain inventory tool with registrar synchronization and expiry tracking.
-- [FinOpsDeck](https://github.com/enjoydarts/finopsdeck) — A self-hosted dashboard for monitoring cloud and API costs.
 
 ## Engineering Focus
 
