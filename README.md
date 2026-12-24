@@ -86,11 +86,11 @@ I write about production AI systems, infrastructure, and the engineering decisio
 ### Latest articles
 
 <!-- LATEST_ARTICLES:START -->
+- [I Just Wanted a GPS Logger\. Somehow I Ended Up Building an Entire IoT Platform\.](https://dev.to/enjoydarts/i-just-wanted-a-gps-logger-somehow-i-ended-up-building-an-entire-iot-platform-1jod) · DEV · 2026-12-24
 - [API代を必死に節約していたら、OpenAIが毎月$200分のAPIクレジットをくれることになった](https://enjoydarts.blog/archives/1034) · Blog · 2026-12-23
 - [月5ドルを節約するために、月200ドルのAIを雇っている](https://zenn.dev/enjoydarts/articles/c200df605c28ed) · Zenn · 2026-12-21
 - [プログラミングが好きだと思っていたけど、どうやら違ったらしい](https://enjoydarts.blog/archives/1032) · Blog · 2026-12-20
 - [GPT、Claude、Gemini、Qwen、MiMo。17\.8万回の要約ログから振り返るLLM選び](https://zenn.dev/enjoydarts/articles/4f318c1dfba6e5) · Zenn · 2026-12-20
-- [AI Made Coding Cheap\. Maintenance Is Still Expensive\.](https://dev.to/enjoydarts/ai-made-coding-cheap-maintenance-is-still-expensive-15dj) · DEV · 2026-12-19
 <!-- LATEST_ARTICLES:END -->
 
 ### Find more
